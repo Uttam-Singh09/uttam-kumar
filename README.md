@@ -16,10 +16,11 @@
 [![Follow @uttamkumar](https://img.shields.io/badge/FOLLOW-@UTTAMKUMARf3f6f4?style=for-the-badge&color=FF5733&labelColor=2E2E2E)](https://github.com/Uttam-Singh09)
 ## 📈 GitHub Stats
 
-![Uttam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=princechouksey&show_icons=true&theme=radical)!
+![Uttam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Uttam-Singh09&show_icons=true&theme=radical)!
 
 ---
 
 > _"Code is not just syntax, it's poetry in logic."_  
 Let’s connect, code, and create something amazing together! 🚀
+
 
